@@ -39,7 +39,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Log in to GitHub Container Registry
         uses: docker/login-action@v3
@@ -103,7 +103,7 @@ jobs:
 
     steps:
       - name: Checkout (for compose files)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Copy compose files to the instance
         uses: appleboy/scp-action@v0.1.7
