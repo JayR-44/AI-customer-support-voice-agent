@@ -13,7 +13,7 @@ require (
 	github.com/pion/ice/v4 v4.4.10
 	github.com/pion/interceptor v0.1.53
 	github.com/pion/rtp v1.10.6
-	github.com/pion/turn/v5 v5.1.4
+	github.com/pion/turn/v5 v5.1.5
 	github.com/pion/webrtc/v4 v4.2.30
 	github.com/sashabaranov/go-openai v1.36.1
 	golang.org/x/crypto v0.53.0
